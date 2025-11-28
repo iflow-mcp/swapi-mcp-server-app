@@ -1,5 +1,5 @@
 {
-  "name": "swapi-mcp-server-app",
+  "name": "@iflow-mcp/swapi-mcp-server-app",
   "version": "1.0.0",
   "description": "An application for study purposes to understand more about MCP with TypeScript using Star Wars API",
   "main": "index.js",
